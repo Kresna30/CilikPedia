@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Demam Tinggi",
+    "description": "Suhu tubuh anak melonjak di atas 38.5 derajat Celsius."
+  },
+  {
+    "id": 2,
+    "name": "Batuk Berdahak",
+    "description": "Batuk yang disertai produksi lendir atau dahak di saluran pernapasan."
+  },
+  {
+    "id": 3,
+    "name": "Bintik Merah pada Kulit",
+    "description": "Muncul bintik-bintik kemerahan kecil di permukaan kulit akibat pecahnya pembuluh darah kapiler."
+  },
+  {
+    "id": 4,
+    "name": "Lemas dan Lesu",
+    "description": "Anak tampak tidak berenergi dan rewel sepanjang hari."
+  },
+  {
+    "id": 5,
+    "name": "Pilek dan Hidung Tersumbat",
+    "description": "Keluar lendir cair dari hidung atau kesulitan bernapas lewat hidung."
+  },
+  {
+    "id": 6,
+    "name": "Sakit Tenggorokan",
+    "description": "Rasa nyeri, gatal, atau perih di tenggorokan terutama saat menelan makanan."
+  },
+  {
+    "id": 7,
+    "name": "Diare",
+    "description": "Buang air besar dengan konsistensi cair lebih dari 3 kali sehari."
+  },
+  {
+    "id": 8,
+    "name": "Mual dan Muntah",
+    "description": "Perasaan ingin muntah atau keluarnya isi lambung secara paksa melalui mulut."
+  },
+  {
+    "id": 9,
+    "name": "Ruam Lepuh Berair",
+    "description": "Muncul bintil-bintil merah yang berisi cairan jernih dan terasa gatal di kulit."
+  },
+  {
+    "id": 10,
+    "name": "Nyeri Sendi dan Otot",
+    "description": "Rasa sakit atau pegal-pegal di bagian persendian dan otot tubuh anak."
+  },
+  {
+    "id": 11,
+    "name": "Hilang Nafsu Makan",
+    "description": "Anak menolak makan atau minum secara drastis."
+  },
+  {
+    "id": 12,
+    "name": "Pembengkakan Kelenjar Getah Bening",
+    "description": "Terasa benjolan kecil di sekitar leher atau rahang bawah."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Flu Biasa (Common Cold)",
+    "description": "Infeksi virus ringan pada saluran pernapasan atas.",
+    "level": 1
+  },
+  {
+    "id": 2,
+    "name": "Demam Berdarah (DBD)",
+    "description": "Penyakit menular yang disebabkan oleh virus Dengue melalui gigitan nyamuk Aedes aegypti.",
+    "level": 3
+  },
+  {
+    "id": 3,
+    "name": "Radang Tenggorokan (Faringitis)",
+    "description": "Peradangan pada selaput lendir tenggorokan yang sering disebabkan oleh infeksi bakteri atau virus.",
+    "level": 2
+  },
+  {
+    "id": 4,
+    "name": "Muntaber (Gastroenteritis)",
+    "description": "Peradangan pada dinding lambung dan usus yang memicu diare serta muntah.",
+    "level": 2
+  },
+  {
+    "id": 5,
+    "name": "Cacar Air (Varicella)",
+    "description": "Infeksi virus yang sangat menular dan ditandai dengan munculnya ruam lepuh gatal di seluruh tubuh.",
+    "level": 2
+  },
+  {
+    "id": 6,
+    "name": "Campak (Measles)",
+    "description": "Infeksi virus serius pada anak yang ditandai dengan demam tinggi dan ruam merah menyeluruh.",
+    "level": 3
+  }
+]

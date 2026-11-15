@@ -1,0 +1,26 @@
+    <nav class="navbar navbar-expand-md bg-white border-bottom">
+        <div class="container-fluid px-lg-5">
+            <a class="navbar-brand" href="/home"><img src="/cilikpedia-logo.png" alt="CilikPedia" width="155"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Buka menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+                    <li class="nav-item"><a class="nav-link" href="/home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/home#articleCards">Articles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/diseases">Diseases</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/symptoms">Symptoms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/childdiagnose/check">Cek Gejala</a></li>
+
+                    <li class="nav-item"><a class="nav-link" href="/children">Profil Anak</a></li>
+                    
+                    <li class="nav-item"><span class="badge text-bg-primary">
+                            <%= role %>
+                        </span></li>
+                    <li class="nav-item"><a class="btn btn-outline-danger" href="/logout/<%= role %>">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>

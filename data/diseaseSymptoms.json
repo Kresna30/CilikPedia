@@ -1,0 +1,28 @@
+[
+  { "id": 1, "DiseaseId": 1, "SymptomId": 2 },
+  { "id": 2, "DiseaseId": 1, "SymptomId": 5 },
+  { "id": 3, "DiseaseId": 1, "SymptomId": 6 },
+  
+  { "id": 4, "DiseaseId": 2, "SymptomId": 1 },
+  { "id": 5, "DiseaseId": 2, "SymptomId": 3 },
+  { "id": 6, "DiseaseId": 2, "SymptomId": 4 },
+  { "id": 7, "DiseaseId": 2, "SymptomId": 10 },
+  
+  { "id": 8, "DiseaseId": 3, "SymptomId": 1 },
+  { "id": 9, "DiseaseId": 3, "SymptomId": 6 },
+  { "id": 10, "DiseaseId": 3, "SymptomId": 12 },
+  
+  { "id": 11, "DiseaseId": 4, "SymptomId": 4 },
+  { "id": 12, "DiseaseId": 4, "SymptomId": 7 },
+  { "id": 13, "DiseaseId": 4, "SymptomId": 8 },
+  { "id": 14, "DiseaseId": 4, "SymptomId": 11 },
+  
+  { "id": 15, "DiseaseId": 5, "SymptomId": 1 },
+  { "id": 16, "DiseaseId": 5, "SymptomId": 4 },
+  { "id": 17, "DiseaseId": 5, "SymptomId": 9 },
+  
+  { "id": 18, "DiseaseId": 6, "SymptomId": 1 },
+  { "id": 19, "DiseaseId": 6, "SymptomId": 2 },
+  { "id": 20, "DiseaseId": 6, "SymptomId": 5 },
+  { "id": 21, "DiseaseId": 6, "SymptomId": 3 }
+]
